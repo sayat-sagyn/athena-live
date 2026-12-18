@@ -1,0 +1,14 @@
+# Боевые ссылки и конфигурация
+endpoints.go
+future.go
+egen_teams.go
+
+# Скомпилированные бинарники
+*.exe
+athena
+
+# Логи и системный мусор
+debug.log
+*.log
+.vscode/
+.idea/
